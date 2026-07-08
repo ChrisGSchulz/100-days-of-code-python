@@ -5,7 +5,7 @@ bill = 0
 if height >= 120:
     print("You can ride the rollercoaster")
     age = int(input("What is your age? "))
-    if age <= 12:
+    if age < 12:
         bill = 5
         print("Child tickets are $5.")
     elif age <= 18:
